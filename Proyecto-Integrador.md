@@ -1,1 +1,1 @@
-https://ideaboardz.com/for/ISPC%20Grupo%2002/4600802
+Retrospectiva de cierre de Sprint: https://ideaboardz.com/for/ISPC%20Grupo%2002/4600802
